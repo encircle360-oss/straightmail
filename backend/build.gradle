@@ -13,7 +13,7 @@ buildscript {
 }
 
 plugins {
-    id "org.springframework.boot" version "4.2.0"
+    id "org.springframework.boot" version "4.2.1"
     id "io.spring.dependency-management" version "1.1.7"
     id "java"
     id "jacoco"
@@ -78,14 +78,14 @@ dependencies {
     // Jackson 3 (Spring Boot 4): java.time support is built-in, no separate jsr310 module needed.
 
     // OpenAPI documentation - compatible with Spring Boot 4.x (Jackson 3)
-    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1'
+    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:3.3.0'
 
     // JGit for Git template sync
     implementation 'org.eclipse.jgit:org.eclipse.jgit:7.8.1.202611041320-r'
 
     // ShedLock for distributed scheduling (HA-safe git-sync)
-    implementation 'net.javacrumbs.shedlock:shedlock-spring:7.12.0'
-    implementation 'net.javacrumbs.shedlock:shedlock-provider-jdbc-template:7.12.0'
+    implementation 'net.javacrumbs.shedlock:shedlock-spring:7.13.0'
+    implementation 'net.javacrumbs.shedlock:shedlock-provider-jdbc-template:7.13.0'
 
     // Observability: Micrometer tracing with OpenTelemetry bridge and OTLP exporter
     implementation 'io.micrometer:micrometer-tracing-bridge-otel'
